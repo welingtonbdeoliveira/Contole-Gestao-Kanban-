@@ -1,0 +1,2 @@
+# Desenvolvimento
+Node LTS e pnpm com versões fixadas no bootstrap; TypeScript strict, ESLint, Prettier, Zod. Nomes de código em inglês. API, domínio e persistência separados. Testes Vitest e Playwright; CI após bootstrap com pnpm install --frozen-lockfile, lint, typecheck, test, build. Esses scripts ainda não existem. Fixtures exclusivamente sintéticas. Conventional Commits e PR por GF. Não instalar dependências sem justificar. Não criar workflow que falhe por ausência de código.

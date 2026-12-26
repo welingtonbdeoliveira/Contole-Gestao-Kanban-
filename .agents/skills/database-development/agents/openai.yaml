@@ -1,0 +1,3 @@
+interface:
+  display_name: "Modelar banco e migrations SQLite/PostgreSQL"
+  short_description: "Modelar banco e migrations SQLite/PostgreSQL"

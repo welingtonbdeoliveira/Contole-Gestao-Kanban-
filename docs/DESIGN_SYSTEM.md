@@ -1,0 +1,2 @@
+# Design system proposto
+Interface administrativa em pt-BR, responsiva, acessível por teclado, contraste adequado, estados de loading/erro/vazio. Paleta proposta: navy #10243D, teal #0D9488, neutros; vermelho apenas erro. Sidebar, cabeçalho de competência/empresa, tabelas filtráveis, formulários com validação inline e Kanban com alternativa de teclado. Mostrar origem, vigência, moeda BRL, datas locais e status por texto além de cor. Confirmação para fechamento e ações irreversíveis. Não exibir dados sensíveis por padrão.

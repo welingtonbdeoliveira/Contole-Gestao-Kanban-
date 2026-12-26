@@ -1,0 +1,2 @@
+# Status — 26/12/2026
+Fase: documentação inicial. Aplicação, migrations, CI e testes ainda não implementados. Próxima tarefa GF-000; GF-001 em paralelo com responsável pelo produto. SQLite inicial confirmado; PostgreSQL futuro. Stack complementar proposta. Meta 15/01/2027 condicionada a disponibilidade e validação. Não publicar fontes privadas. Atualizar este arquivo a cada entrega com GF, commit/PR, testes e bloqueios.

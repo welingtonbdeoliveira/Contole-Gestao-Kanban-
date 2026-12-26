@@ -1,0 +1,2 @@
+# Segurança
+Repositório público: proibir dados pessoais, planilhas reais, faturas, regras comerciais identificáveis, credenciais, bancos e logs sensíveis. Dados sintéticos apenas. Autorização server-side por tenant/empresa/centro; menor privilégio, trilha de auditoria, criptografia em trânsito, backups e teste de restauração. Não registrar dados clínicos. Reportar vulnerabilidades privadamente ao mantenedor, nunca em issue pública. Não implantar dados reais sem revisão e homologação.
