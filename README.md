@@ -272,6 +272,8 @@ O repositório é a fonte de contexto compartilhada para o desenvolvimento com C
 
 ### Contribuições ao repositório
 
+<a href="https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors"><img src="./docs/assets/contribution-overview.svg" width="720" alt="Distribuição das contribuições: Tiago 20%, Welington 80% — retrato histórico por commits"/></a>
+
 [![Contribuidores](https://contrib.rocks/image?repo=welingtonbdeoliveira/Contole-Gestao-Kanban-)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors)
 
 [![Tiago](https://img.shields.io/badge/Tiago-20%25-0D9488?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=tiagosantandeo)
