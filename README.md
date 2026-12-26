@@ -233,6 +233,43 @@ O repositório é a fonte de contexto compartilhada para o desenvolvimento com C
 
 </details>
 
+## Equipe de desenvolvimento
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/tiagosantandeo"><img src="https://github.com/tiagosantandeo.png?size=120" width="100" alt="Tiago"/></a><br/>
+<strong>Tiago</strong><br/>
+<a href="https://github.com/tiagosantandeo">@tiagosantandeo</a><br/>
+<sub>Desenvolvedor</sub><br/>
+<a href="https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=tiagosantandeo">Histórico individual de commits</a>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/welingtonbdeoliveira"><img src="https://github.com/welingtonbdeoliveira.png?size=120" width="100" alt="Welington"/></a><br/>
+<strong>Welington</strong><br/>
+<a href="https://github.com/welingtonbdeoliveira">@welingtonbdeoliveira</a><br/>
+<sub>Desenvolvedor</sub><br/>
+<a href="https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=welingtonbdeoliveira">Histórico individual de commits</a>
+</td>
+</tr>
+</table>
+
+### Contribuições ao repositório
+
+[![Contribuidores](https://contrib.rocks/image?repo=welingtonbdeoliveira/Contole-Gestao-Kanban-)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors)
+
+[![Tiago](https://img.shields.io/badge/Tiago-25%25-0D9488?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=tiagosantandeo)
+[![Welington](https://img.shields.io/badge/Welington-75%25-2563EB?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=welingtonbdeoliveira)
+
+<sub>Retrato histórico: 1 e 3 commits, respectivamente, na main em 26/12/2026, antes desta atualização. Percentuais por quantidade de commits, não por esforço ou autoria intelectual.</sub>
+
+[Ver gráficos atualizados de contribuição](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors)
+
+</div>
+
+---
+
 ## Comece por aqui
 
 ```bash
