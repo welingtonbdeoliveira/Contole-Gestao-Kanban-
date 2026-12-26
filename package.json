@@ -1,0 +1,21 @@
+{
+  "name": "gestaoflow",
+  "private": true,
+  "packageManager": "pnpm@10.34.10",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "eslint apps --max-warnings 0",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "start": "node apps/api/dist/server.js",
+    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm audit"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "4.1.12"
+  }
+}
