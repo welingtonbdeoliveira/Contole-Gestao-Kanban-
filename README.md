@@ -1,16 +1,63 @@
-# GestãoFlow | NWTech
+<div align="center">
 
-**Gestão administrativa integrada — uma informação, múltiplas rotinas.**
+<img src="https://img.shields.io/badge/NWTECH-%E2%80%A2%20PRODUCT%20ENGINEERING-10243D?style=for-the-badge" alt="NWTech" />
 
-![Status](https://img.shields.io/badge/status-planejamento-blue) ![TypeScript](https://img.shields.io/badge/TypeScript-stack-3178C6) ![SQLite](https://img.shields.io/badge/database-SQLite-003B57)
+# GestãoFlow
 
-## Objetivo
-Centralizar colaboradores, vínculos, benefícios, competências, conferências e rateios por centro de custo. O Kanban coordena o trabalho; não substitui as validações financeiras.
+### Uma informação. Múltiplas rotinas. Gestão integrada.
 
-**Meta:** MVP demonstrável em 15/01/2027, condicionado à homologação. Ainda não há aplicação executável.
+Plataforma de gestão administrativa e financeira orientada a automações,<br/>
+conferências inteligentes e controle por centro de custo.
 
-## Stack
-React, TypeScript, Vite, Tailwind CSS, Node.js, Fastify, Prisma, SQLite inicialmente e PostgreSQL futuramente; Zod, pnpm, Vitest e Playwright. Sem Docker ou Supabase obrigatório.
+![Status](https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-0D9488?style=flat-square)
+![MVP](https://img.shields.io/badge/META%20MVP-15%20JAN%202027-2563EB?style=flat-square)
+![Database](https://img.shields.io/badge/SQLITE-FIRST-64748B?style=flat-square)
+
+[Visão do produto](#visão-do-produto) · [Fluxogramas](#arquitetura-funcional--do-cadastro-ao-fechamento) · [Stack](#stack-tecnológica) · [Documentação](#central-de-documentação) · [Começar](#comece-por-aqui)
+
+</div>
+
+---
+
+## Visão do produto
+
+O **GestãoFlow** transforma rotinas administrativas dispersas em uma operação integrada. Um cadastro centralizado alimenta benefícios, cálculos e rateios; o Kanban organiza as conferências e aprovações até o fechamento mensal.
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧩 Centralização
+Empresas, colaboradores, vínculos, lotações e centros de custo em uma base única.
+
+</td>
+<td width="50%">
+
+### ⚡ Automação
+Benefícios, parâmetros com vigência e rotinas recorrentes sem recadastro manual.
+
+</td>
+</tr>
+<tr>
+<td>
+
+### 📊 Inteligência financeira
+Rateios configuráveis, conciliação e rastreabilidade dos valores.
+
+</td>
+<td>
+
+### 🛡️ Governança
+Conferência Kanban, permissões, aprovação e histórico de competências.
+
+</td>
+</tr>
+</table>
+
+> [!NOTE]
+> Projeto em fase de documentação e fundação. A meta é um MVP demonstrável em **15/01/2027**, condicionado à homologação. A aplicação ainda não está disponível para execução.
+
+---
 
 ## Arquitetura funcional · do cadastro ao fechamento
 
@@ -107,22 +154,105 @@ flowchart LR
  class V,F success
 ```
 
-## Documentação
-- [Produto e escopo](docs/PRODUCT.md)
-- [Arquitetura](docs/ARCHITECTURE.md)
-- [Regras de negócio](docs/BUSINESS_RULES.md)
-- [Modelo de dados](docs/DATABASE.md)
-- [Backlog](docs/BACKLOG.md) e [cronograma](ROADMAP.md)
-- [Validação](docs/VALIDATION.md)
-- [Design system](docs/DESIGN_SYSTEM.md)
-- [Desenvolvimento](docs/DEVELOPMENT.md)
-- [Onboarding](docs/ONBOARDING.md)
-- [Status](docs/PROJECT_STATUS.md)
-- [Instruções para agentes](AGENTS.md)
-- [Segurança](SECURITY.md)
 
-## Confidencialidade
-Repositório público: somente documentação sanitizada e dados sintéticos. Fontes reais e regras comerciais específicas permanecem em ambiente privado. Não publicar planilhas, dados pessoais ou segredos.
+---
 
-## Começar
-Clone o repositório, leia AGENTS.md e docs/ONBOARDING.md. A primeira tarefa é GF-000; os comandos de instalação e execução serão habilitados após o bootstrap.
+## Stack tecnológica
+
+<div align="center">
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+
+![Node](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-222222?style=for-the-badge&logo=fastify&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-futuro-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+</div>
+
+| Camada | Padrão |
+| :--- | :--- |
+| Interface | React · Vite · Tailwind CSS |
+| API e domínio | Node.js · Fastify · TypeScript · Zod |
+| Persistência | Prisma · SQLite inicial · PostgreSQL futuro |
+| Qualidade | Vitest · Playwright · GitHub Actions (planejado) |
+| Dependências | pnpm |
+
+**SQLite-first, PostgreSQL-ready.** Desenvolvimento local sem servidor de banco, Docker ou Supabase obrigatório. A migração futura exige migrations próprias, transferência e validação dos dados. [Leia a decisão arquitetural →](docs/decisions/ADR-001-database-strategy.md)
+
+## Roadmap do MVP
+
+| Marco | Janela prevista |
+| :--- | :--- |
+| Fundação e documentação | 26–28 dez |
+| Organização, acesso e colaboradores | 29 dez–02 jan |
+| Benefícios, competências e rateio | 03–07 jan |
+| Conferência e Kanban mínimo | 08–11 jan |
+| Exportação, testes e piloto | 12–14 jan |
+| Demonstração do MVP | **15 jan 2027** |
+
+[Backlog completo →](docs/BACKLOG.md) · [Roadmap →](ROADMAP.md) · [Status atual →](docs/PROJECT_STATUS.md)
+
+---
+
+## Central de documentação
+
+| Produto & negócio | Engenharia & qualidade |
+| :--- | :--- |
+| [Visão e escopo](docs/PRODUCT.md) | [Arquitetura](docs/ARCHITECTURE.md) |
+| [Regras de negócio](docs/BUSINESS_RULES.md) | [Modelo de dados](docs/DATABASE.md) |
+| [Backlog](docs/BACKLOG.md) | [Padrões de desenvolvimento](docs/DEVELOPMENT.md) |
+| [Validação e homologação](docs/VALIDATION.md) | [Design system](docs/DESIGN_SYSTEM.md) |
+| [Roadmap](ROADMAP.md) | [Segurança](SECURITY.md) |
+| [Status do projeto](docs/PROJECT_STATUS.md) | [Contribuição](CONTRIBUTING.md) |
+
+## Desenvolvimento assistido por IA
+
+O repositório é a fonte de contexto compartilhada para o desenvolvimento com Codex.
+
+**[AGENTS.md](AGENTS.md)** — instruções permanentes, critérios de aceite e limites de atuação.
+
+<details>
+<summary><strong>Explorar as 9 skills especializadas</strong></summary>
+
+| Skill | Responsabilidade |
+| :--- | :--- |
+| [Contexto](.agents/skills/gestao-flow-context/SKILL.md) | Planejamento e escopo |
+| [Frontend](.agents/skills/frontend-development/SKILL.md) | Interfaces e componentes |
+| [Backend](.agents/skills/backend-development/SKILL.md) | APIs e serviços |
+| [Database](.agents/skills/database-development/SKILL.md) | Persistência e migrations |
+| [Business Rules](.agents/skills/business-rules/SKILL.md) | Regras administrativas |
+| [Financial Allocation](.agents/skills/financial-allocation/SKILL.md) | Rateios e precisão |
+| [Excel Import](.agents/skills/excel-import/SKILL.md) | Importação e conciliação |
+| [Quality Assurance](.agents/skills/quality-assurance/SKILL.md) | Testes e regressões |
+| [Security Review](.agents/skills/security-review/SKILL.md) | Segurança e privacidade |
+
+</details>
+
+## Comece por aqui
+
+```bash
+git clone https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-.git
+cd Contole-Gestao-Kanban-
+```
+
+Abra a pasta no Codex, leia [AGENTS.md](AGENTS.md) e siga o [guia de onboarding](docs/ONBOARDING.md). A primeira tarefa é **GF-000**; os comandos de instalação e execução serão definidos no bootstrap.
+
+> [!IMPORTANT]
+> Repositório público. Utilize exclusivamente dados sintéticos. Não publique planilhas reais, dados pessoais, credenciais ou informações comerciais confidenciais. Regras não homologadas devem permanecer identificadas como pendentes.
+
+---
+
+<div align="center">
+
+**GestãoFlow · NWTech**
+
+Desenvolver com simplicidade. Arquitetar para evolução.
+
+[Changelog](CHANGELOG.md) · [Segurança](SECURITY.md) · [Contribuir](CONTRIBUTING.md)
+
+</div>
