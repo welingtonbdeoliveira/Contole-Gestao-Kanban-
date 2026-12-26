@@ -139,7 +139,11 @@ Uma tarefa só está concluída quando:
 - critérios de aceite verificáveis foram atendidos;
 - regras usadas têm estado de validação explícito;
 - código e contratos seguem arquitetura e segurança;
-- testes aplicáveis foram executados ou bloqueios reportados sem mascarar falhas;
+- cada tópico do ROADMAP.md permanece [ ] até cumprir todos os requisitos abaixo e os demais critérios desta seção. Falha, bloqueio ou evidência ausente impede [x].
+  1. Gerar arquivos *.spec.ts (ou *.spec.tsx) vinculados ao GF e aos critérios de aceite antes do código. Registrar falha esperada, implementação e nova execução após refatorar.
+  2. Validar tipos, descoberta e execução dos specs. Exigir 100% dos testes TDD e de regressão aprovados, sem ignorados, pendentes ou desativados. Suíte ausente bloqueia. Taxa de aprovação e cobertura de código são métricas distintas.
+  3. Aprovar lint, typecheck, build, revisão de segurança, testes negativos e auditoria de vulnerabilidades. Corrigir achados e repetir as validações. Exigir revisão humana de segurança conforme CONTRIBUTING.md.
+  4. Registrar no PR e em docs/PROJECT_STATUS.md os specs, resultados, revisão e evidências sanitizadas antes de marcar [x]. Reabrir em caso de regressão.
 - diff não contém dados reais, segredos ou alterações alheias;
 - documentação e status foram atualizados;
 - riscos, limitações e próximos passos foram comunicados;

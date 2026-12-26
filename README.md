@@ -70,7 +70,7 @@ Conferência Kanban, permissões, aprovação e histórico de competências.
 </table>
 
 > [!NOTE]
-> Projeto em fase de documentação e fundação. A meta é um MVP demonstrável em **15/01/2027**, condicionado à homologação. A aplicação ainda não está disponível para execução.
+> Projeto em fase de documentação e fundação. A meta é um MVP demonstrável em **15/01/2027**, condicionado à homologação. A [API de diagnóstico local](docs/DEVELOPMENT.md) já pode ser executada. Interface e banco estão pendentes.
 
 ---
 
@@ -294,7 +294,7 @@ git clone https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-.git
 cd Contole-Gestao-Kanban-
 ```
 
-Abra a pasta no Codex, leia [AGENTS.md](AGENTS.md) e siga o [guia de onboarding](docs/ONBOARDING.md). A primeira tarefa é **GF-000**; os comandos de instalação e execução serão definidos no bootstrap.
+Abra a pasta no Codex, leia [AGENTS.md](AGENTS.md) e siga o [guia de onboarding](docs/ONBOARDING.md). Acompanhe a **GF-000** no [checklist por fase](ROADMAP.md) e siga o [guia de execução](docs/DEVELOPMENT.md).
 
 > [!IMPORTANT]
 > Repositório público. Utilize exclusivamente dados sintéticos. Não publique planilhas reais, dados pessoais, credenciais ou informações comerciais confidenciais. Regras não homologadas devem permanecer identificadas como pendentes.
