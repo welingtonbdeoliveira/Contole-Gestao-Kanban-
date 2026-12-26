@@ -6,3 +6,6 @@ Leia README, docs/PROJECT_STATUS.md, docs/BACKLOG.md e docs/BUSINESS_RULES.md an
 - Teste casos normais, bordas, isolamento, duplicidade e regressão. Não declarar teste executado sem executar. Não aprovar cálculo com regra pendente.
 - Branch feat/GF-xxx-descricao, commits convencionais, PR pequeno; não force push nem altere produção. Atualize status e docs no mesmo PR. Relate arquivos, testes, limitações e próximo passo.
 - Não alterar originais nem criar regras trabalhistas legais. Se documentação conflitar, parar e pedir decisão.
+
+## Padrão obrigatório de commits
+Use Conventional Commits: prefixos em inglês (`feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `style`, `perf`, `build`, `ci`, `revert`), descrição e corpo em português do Brasil. Escopo opcional técnico; descrição objetiva, preferencialmente no infinitivo. Exemplos: `feat(cadastro): adicionar colaboradores`, `fix(rateio): corrigir arredondamento`, `docs: atualizar guia de instalação`. Não traduzir os prefixos. Aplica-se a commits humanos e gerados por IA.
