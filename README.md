@@ -19,6 +19,21 @@ conferências inteligentes e controle por centro de custo.
 
 ---
 
+## Equipe · visão rápida
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%"><a href="https://github.com/tiagosantandeo"><img src="https://github.com/tiagosantandeo.png?size=120" width="76" alt="Tiago"/></a><br/><strong>Tiago</strong><br/><a href="https://github.com/tiagosantandeo">@tiagosantandeo</a></td>
+<td align="center" width="50%"><a href="https://github.com/welingtonbdeoliveira"><img src="https://github.com/welingtonbdeoliveira.png?size=120" width="76" alt="Welington"/></a><br/><strong>Welington</strong><br/><a href="https://github.com/welingtonbdeoliveira">@welingtonbdeoliveira</a></td>
+</tr>
+</table>
+<a href="https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors"><img src="docs/assets/contribution-overview.svg" width="720" alt="Tiago 20%, Welington 80% — distribuição histórica por commits"/></a><br/>
+<a href="#equipe-de-desenvolvimento">Equipe completa</a> · <a href="https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors">Estatísticas atualizadas no GitHub</a>
+</div>
+
+---
+
 ## Visão do produto
 
 O **GestãoFlow** transforma rotinas administrativas dispersas em uma operação integrada. Um cadastro centralizado alimenta benefícios, cálculos e rateios; o Kanban organiza as conferências e aprovações até o fechamento mensal.
@@ -259,10 +274,10 @@ O repositório é a fonte de contexto compartilhada para o desenvolvimento com C
 
 [![Contribuidores](https://contrib.rocks/image?repo=welingtonbdeoliveira/Contole-Gestao-Kanban-)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors)
 
-[![Tiago](https://img.shields.io/badge/Tiago-25%25-0D9488?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=tiagosantandeo)
-[![Welington](https://img.shields.io/badge/Welington-75%25-2563EB?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=welingtonbdeoliveira)
+[![Tiago](https://img.shields.io/badge/Tiago-20%25-0D9488?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=tiagosantandeo)
+[![Welington](https://img.shields.io/badge/Welington-80%25-2563EB?style=flat-square)](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/commits/main/?author=welingtonbdeoliveira)
 
-<sub>Retrato histórico: 1 e 3 commits, respectivamente, na main em 26/12/2026, antes desta atualização. Percentuais por quantidade de commits, não por esforço ou autoria intelectual.</sub>
+<sub>Retrato histórico: 1 e 4 commits, respectivamente, na main em 26/12/2026, antes desta atualização. Percentuais por quantidade de commits, não por esforço ou autoria intelectual.</sub>
 
 [Ver gráficos atualizados de contribuição](https://github.com/welingtonbdeoliveira/Contole-Gestao-Kanban-/graphs/contributors)
 
