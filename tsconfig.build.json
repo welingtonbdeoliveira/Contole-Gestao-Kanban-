@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "apps/api/src",
+    "outDir": "apps/api/dist",
+    "noEmitOnError": true
+  },
+  "exclude": ["**/*.spec.ts"]
+}

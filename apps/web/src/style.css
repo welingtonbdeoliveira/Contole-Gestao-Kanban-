@@ -1,0 +1,82 @@
+body {
+  font:
+    16px "Segoe UI",
+    sans-serif;
+  color: #10243d;
+  background: #f3f6fa;
+}
+header {
+  background: #10243d;
+  color: white;
+  padding: 20px 7%;
+  font-size: 23px;
+}
+header span {
+  color: #5eead4;
+}
+small {
+  font: bold 12px monospace;
+  letter-spacing: 2px;
+  color: #096e65;
+}
+header small {
+  color: #c3d1df;
+  margin-left: 12px;
+}
+main {
+  width: min(86%, 700px);
+  margin: 10vh auto;
+}
+h1 {
+  font-size: clamp(28px, 5vw, 40px);
+  letter-spacing: -1px;
+  margin: 10px 0 32px;
+}
+section {
+  background: white;
+  border: 1px solid #dae3ec;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px #10243d08;
+}
+section div,
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px;
+  gap: 14px;
+}
+section div {
+  border-bottom: 1px solid #e4ebf2;
+}
+section span {
+  background: #d9faf1;
+  color: #075e54;
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.error {
+  color: #991b1b;
+  background: #fee2e2;
+}
+footer,
+p {
+  font-size: 14px;
+  color: #50647b;
+}
+button {
+  background: #08766d;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background: #055950;
+}

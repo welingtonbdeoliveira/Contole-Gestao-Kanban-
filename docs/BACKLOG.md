@@ -1,5 +1,5 @@
 # Backlog
-Todos os itens estão pendentes. P0 é caminho crítico; homologação é condição de produção.
+GF-000 em andamento. Acompanhe cada tópico no [roadmap](../ROADMAP.md). P0 é caminho crítico; homologação é condição de produção.
 | ID | Entrega | Prioridade | Aceite |
 |---|---|---|---|
 | GF-000 | Bootstrap monorepo | P0 | instalação local, lint, typecheck, teste, build |

@@ -1,5 +1,5 @@
 # Arquitetura
-Monorepo pnpm: apps/web (React/Vite), apps/api (Fastify), packages/domain (regras puras), packages/shared (contratos Zod), packages/ui (componentes). Estrutura planejada, ainda não criada. API REST /api/v1, erros tipados, paginação, validação server-side. Serviços de aplicação orquestram transações via repositories Prisma; domínio não importa ORM. Importações em staging, jobs idempotentes e snapshots versionados. Autenticação e hospedagem a decidir; não implementar credenciais padrão.
+Monorepo pnpm: apps/web (React/Vite), apps/api (Fastify), packages/domain (regras puras), packages/shared (contratos Zod), packages/ui (componentes). O workspace contém apps/api e apps/web. As outras pastas são planejadas. API REST /api/v1, erros tipados, paginação, validação server-side. Serviços de aplicação orquestram transações via repositories Prisma; domínio não importa ORM. Importações em staging, jobs idempotentes e snapshots versionados. Autenticação e hospedagem a decidir; não implementar credenciais padrão.
 ```mermaid
 flowchart LR
  Web --> API --> Services --> Domain
