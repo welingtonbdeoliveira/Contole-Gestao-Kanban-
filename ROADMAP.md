@@ -17,6 +17,7 @@ Cada caixa representa uma entrega verificável. [ ] indica pendência, bloqueio 
 - [ ] **GF-000.1 Ambiente** — fixar Node e pnpm, instalar pelo lockfile e compilar em modo estrito para reproduzir o mesmo ambiente em cada máquina.
 - [ ] **GF-000.2 Diagnóstico** — testar a disponibilidade da API local e limitar a resposta a um estado público para diagnosticar falhas sem expor configurações.
 - [ ] **GF-000.3 Integração contínua** — repetir instalação, lint, tipos, specs, build e auditoria em cada PR para impedir regressões silenciosas.
+- [ ] **GF-000.4 Diagnóstico web** — consultar a API pelo frontend e permitir nova tentativa para detectar indisponibilidade ou resposta inválida antes de usar o sistema.
 - [ ] **GF-001 Fontes** — catalogar campos, aliases, versões e responsáveis em ambiente privado para resolver divergências antes de importar.
 
 ### Fase 2 · Organização e acesso (P0)

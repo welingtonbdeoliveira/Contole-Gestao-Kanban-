@@ -70,7 +70,7 @@ Conferência Kanban, permissões, aprovação e histórico de competências.
 </table>
 
 > [!NOTE]
-> Projeto em fase de documentação e fundação. A meta é um MVP demonstrável em **15/01/2027**, condicionado à homologação. A [API de diagnóstico local](docs/DEVELOPMENT.md) já pode ser executada. Interface e banco estão pendentes.
+> Projeto em fase de documentação e fundação. A meta é um MVP demonstrável em **15/01/2027**, condicionado à homologação. A [API de diagnóstico local](docs/DEVELOPMENT.md) já pode ser executada. A tela de diagnóstico web está disponível. O Kanban e o banco estão pendentes.
 
 ---
 
